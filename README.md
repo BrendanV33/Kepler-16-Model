@@ -32,6 +32,10 @@ For each body, the acceleration is the sum of the gravitational contributions fr
 
 Parameter source: [Doyle et al. (2011), Kepler-16: A Transiting Circumbinary Planet, Table 1](https://inspirehep.net/files/0125cc09340b2fdcabb49ee5e59d323c) and [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-16).
 
+## Orbital Animation
+
+![Kepler-16 Orbital Simulation](results/05_orbital_animation.gif)
+
 ## Run locally
 
 Python 3.10 or newer recommended. Tested with Python 3.12.16, NumPy 2.3.5, Matplotlib 3.10.8.
