@@ -1,0 +1,49 @@
+Kepler-16 System Parameters
+Mass of Kepler-16A: 1.3714e+30 kg
+Mass of Kepler-16B: 4.0276e+29 kg
+Mass of Kepler-16b: 6.3208e+26 kg
+Observed planet period: 228.776 days
+Keplerian planet period: 228.795 days
+Observed binary period: 41.079 days
+Keplerian binary period: 41.079 days
+
+Initial Orbital Velocities (before total-COM translation)
+Velocity of Kepler-16A: [     0.         -15838.13749587      0.        ] m/s
+Velocity of Kepler-16B: [    0.         53930.20701507     0.        ] m/s
+Velocity of Kepler-16b: [-3.37447867e+04  2.06627225e-12  0.00000000e+00] m/s
+Initial planet speed: 33744.79 m/s
+
+Simulation Settings
+Timestep: 3953.25 seconds
+Total timesteps: 10000
+Simulation duration: 457.55 days
+
+Energy Conservation
+Initial energy: -5.496793e+38 J
+Maximum relative energy error: 9.240210e-06
+
+Angular Momentum Conservation
+Initial angular momentum magnitude: 6.149019e+44
+Maximum relative angular momentum error: 6.828882e-15
+
+Linear Momentum Conservation
+Maximum normalized momentum change: 4.632926e-15
+
+Planetary Orbital Period Comparison
+Observed period: 228.7760 days
+Simulated azimuthal period: 223.0068 days
+Percent difference: 2.5217%
+
+Timestep Convergence Results
+Timestep (s) | Max Energy Error | Final Position Difference (AU)
+     1199.99 |     8.513221e-07 | 1.278066e-06
+      600.00 |     2.127691e-07 | 3.043071e-07
+      300.00 |     5.320867e-08 | 6.086321e-08
+      150.00 |     1.330216e-08 | Reference
+
+Successive-halving position convergence orders: 2.000, 2.000
+Expected order for Velocity-Verlet: approximately 2
+Energy convergence orders: 2.000, 2.000, 2.000
+Maximum system COM drift: 1.352595e-03 m
+Numerical diagnostic checks passed.
+Results saved in /workspace/scratch/51bad5434388/Kepler16_Project/results
