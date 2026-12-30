@@ -34,7 +34,7 @@ Parameter source: [Doyle et al. (2011), Kepler-16: A Transiting Circumbinary Pla
 
 ## Orbital Animation
 
-![Kepler-16 Orbital Simulation](results/05_orbital_animation.gif)
+![Kepler-16 Orbital Simulation](05_orbital_animation.gif)
 
 ## Run locally
 
