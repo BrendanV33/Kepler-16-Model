@@ -6,13 +6,13 @@ Numerical simulation of the Kepler-16 circumbinary system using Newtonian gravit
 
 ## Results
 
-![Trajectory and angular velocity](results/01_trajectories_and_angular_velocity.png)
+![Trajectory and angular velocity](01_trajectories_and_angular_velocity.png)
 
-![Conservation diagnostics](results/02_energy_and_angular_momentum.png)
+![Conservation diagnostics](02_energy_and_angular_momentum.png)
 
-![Timestep convergence](results/03_timestep_convergence.png)
+![Timestep convergence](03_timestep_convergence.png)
 
-The animation is saved as [MP4](results/05_orbital_animation.mp4). The results folder also includes a CSV of recorded states, compressed NumPy arrays in SI units, the convergence table, and a console log.
+The animation is saved as [MP4](05_orbital_animation.mp4). The results folder also includes a CSV of recorded states, compressed NumPy arrays in SI units, the convergence table, and a console log.
 
 ## Model
 
